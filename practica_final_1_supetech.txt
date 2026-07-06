@@ -1,0 +1,53 @@
+PRÁCTICA FINAL 1 - SUPETECH
+------------------------------
+PASO 1 - Definición de la Problemática.
+
+Problemática: la empresa está perdiendo dinero debido a errores manuales en la conversión de moneda extranjera a moneda nacional (peso mexicano).
+
+Causa: conversiones manuales.
+
+Solución: cálculos automáticos utilizando la cotización oficial del peso mexicano en cada día.
+
+Métricas de éxito: errores de cálculo manual - errores de cálculo automático = ganancia de la empresa por solucionar el problema.
+
+------------------------------
+PASO 2 - Definición del Algoritmo
+
+1.a Solicitar al cliente la moneda a convertir.
+1.b Solicitar al cliente la moneda a convertir el precio del artículo en moneda extranjera.
+
+2. Obtener la cotización del día del peso mexicano respecto de la moneda extranjera a convertir. (en realidad podría ir antes, pero está bien)
+
+3. Multiplicar el precio del artículo x la cotización obtenida.
+
+4. Devolver el valor del artículo en pesos mexicanos al usuario para que pueda efectuar el pago adecuadamente.
+
+-----------------------------
+PASO 3 - Pseudocódigo
+
+Inicio
+
+1a. Mostrar el mensaje "Por favor, inserte la moneda de origen del artículo (EUR/USD): "
+    moneda_extranjera = input(text)
+
+1b. Mostrar el mensaje "Por favor, inserte el precio del artículo que desea calcular: "
+    precio_articulo_moneda_extranjera = input(int())
+
+2. Obtener la cotización del día del peso mexicano respecto de la moneda extranjera a convertir. 
+    tipo_cambio_usd_a_mex = 20.75 ## en el futuro: traer de una bd actualizada.
+    tipo_cambio_eur_a_mex = 23.00 ## en el futuro: traer de una bd actualizada.
+
+3. Realizar la conversión multiplicando el precio del artículo x la cotización obtenida.
+4. Devolver el valor del artículo en pesos mexicanos al usuario para que pueda efectuar el pago adecuadamente.
+
+    if moneda_extranjera == "USD":
+        precio_articulo_pesos = precio_articulo_moneda_extranjera x tipo_cambio_usd_a_mex
+        Mostrar "El precio del artículo es: $", resultado
+    elif moneda_extranjera == "EUR":
+        precio_articulo_pesos = precio_articulo_moneda_extranjera x tipo_cambio_eur_a_mex
+        Mostrar "El precio del artículo es: $", resultado
+    else
+        Mostrar "Tipo de conversión no disponible actualmente".
+
+
+Fin del programa
